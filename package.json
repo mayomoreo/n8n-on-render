@@ -1,0 +1,13 @@
+{
+  "name": "n8n-on-render",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=18 <21" },
+  "scripts": {
+    "build": "echo skip",
+    "start": "npx n8n start --port $PORT"
+  },
+  "dependencies": {
+    "n8n": "^1.61.0"
+  }
+}
